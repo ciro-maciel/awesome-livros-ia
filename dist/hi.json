@@ -3,7 +3,7 @@
   "language": "hi",
   "title": "Awesome livros de IA",
   "description": "पुर्तगाली में कृत्रिम बुद्धिमत्ता (AI) की किताबें: पहले इस्तेमाल से पेशे तक, बनाने वालों से लेकर बहस तक।",
-  "updated": "2026-11-10",
+  "updated": "2026-12-13",
   "categories": [
     {
       "id": "comeco",
@@ -174,6 +174,28 @@
           ],
           "ours": true,
           "added": "2026-11-10"
+        },
+        {
+          "name": "Forward Deployed Marketer (vol. 15)",
+          "url": "https://ciromaciel.click/books/forward-deployed-marketer",
+          "link": "https://go.mymarketing.click/livia-forward-deployed-marketer-vol-15",
+          "description": "वह व्यक्ति कैसे बनें जो AI को पायलट प्रोजेक्ट से मार्केटिंग के रोज़मर्रा के काम तक ले जाता है।",
+          "tags": [
+            "pago"
+          ],
+          "ours": true,
+          "added": "2026-12-13"
+        },
+        {
+          "name": "Vibe Coding (vol. 16)",
+          "url": "https://ciromaciel.click/books/vibe-coding",
+          "link": "https://go.mymarketing.click/livia-vibe-coding-vol-16",
+          "description": "AI से बात करके ऐप और सिस्टम कैसे बनाएँ, पहले अनुरोध से लेकर लॉगिन, डेटा और बिलिंग वाले चालू सिस्टम तक।",
+          "tags": [
+            "pago"
+          ],
+          "ours": true,
+          "added": "2026-12-13"
         }
       ]
     },

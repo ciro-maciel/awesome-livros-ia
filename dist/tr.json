@@ -3,7 +3,7 @@
   "language": "tr",
   "title": "Awesome livros de IA",
   "description": "Portekizce yapay zekâ kitapları: ilk kullanımdan mesleğe, inşa edenden tartışmaya kadar.",
-  "updated": "2026-11-10",
+  "updated": "2026-12-13",
   "categories": [
     {
       "id": "comeco",
@@ -174,6 +174,28 @@
           ],
           "ours": true,
           "added": "2026-11-10"
+        },
+        {
+          "name": "Forward Deployed Marketer (vol. 15)",
+          "url": "https://ciromaciel.click/books/forward-deployed-marketer",
+          "link": "https://go.mymarketing.click/livia-forward-deployed-marketer-vol-15",
+          "description": "Pilottan pazarlama operasyonuna IA'yı taşıyan kişi olmanın yolu.",
+          "tags": [
+            "pago"
+          ],
+          "ours": true,
+          "added": "2026-12-13"
+        },
+        {
+          "name": "Vibe Coding (vol. 16)",
+          "url": "https://ciromaciel.click/books/vibe-coding",
+          "link": "https://go.mymarketing.click/livia-vibe-coding-vol-16",
+          "description": "Yapay zekayla konuşarak uygulama ve sistem nasıl yapılır: ilk istekten giriş, veri ve ödeme içeren, yayında çalışan sisteme kadar.",
+          "tags": [
+            "pago"
+          ],
+          "ours": true,
+          "added": "2026-12-13"
         }
       ]
     },

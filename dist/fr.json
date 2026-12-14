@@ -3,7 +3,7 @@
   "language": "fr",
   "title": "Awesome livros de IA",
   "description": "Livres sur l'intelligence artificielle en portugais : du premier usage à la profession, de ceux qui construisent au débat.",
-  "updated": "2026-11-10",
+  "updated": "2026-12-13",
   "categories": [
     {
       "id": "comeco",
@@ -174,6 +174,28 @@
           ],
           "ours": true,
           "added": "2026-11-10"
+        },
+        {
+          "name": "Forward Deployed Marketer (vol. 15)",
+          "url": "https://ciromaciel.click/books/forward-deployed-marketer",
+          "link": "https://go.mymarketing.click/livia-forward-deployed-marketer-vol-15",
+          "description": "Comment devenir la personne qui fait passer l'IA du pilote à l'exploitation marketing.",
+          "tags": [
+            "pago"
+          ],
+          "ours": true,
+          "added": "2026-12-13"
+        },
+        {
+          "name": "Vibe Coding (vol. 16)",
+          "url": "https://ciromaciel.click/books/vibe-coding",
+          "link": "https://go.mymarketing.click/livia-vibe-coding-vol-16",
+          "description": "Comment créer une application et un système en dialoguant avec l'IA, de la première demande au système en ligne avec connexion, données et facturation.",
+          "tags": [
+            "pago"
+          ],
+          "ours": true,
+          "added": "2026-12-13"
         }
       ]
     },
