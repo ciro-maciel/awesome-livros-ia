@@ -173,6 +173,26 @@
                     ],
                     "added": "2026-11-10",
                     "ours": true
+                },
+                {
+                    "name": "Forward Deployed Marketer (vol. 15)",
+                    "url": "https://ciromaciel.click/books/forward-deployed-marketer",
+                    "description": "Como se tornar quem leva a IA do piloto à operação de marketing.",
+                    "tags": [
+                        "pago"
+                    ],
+                    "added": "2026-12-13",
+                    "ours": true
+                },
+                {
+                    "name": "Vibe Coding (vol. 16)",
+                    "url": "https://ciromaciel.click/books/vibe-coding",
+                    "description": "Como criar app e sistema conversando com a IA, do primeiro pedido ao sistema no ar com login, dados e cobrança.",
+                    "tags": [
+                        "pago"
+                    ],
+                    "added": "2026-12-13",
+                    "ours": true
                 }
             ]
         },
